@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>eBarbershop Admin</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header><h1>eBarbershop Admin</h1></header>
+
+  <main id="login">
+    <form id="form">
+      <input type="password" id="password" placeholder="Parol" required>
+      <button>Kirish</button>
+      <p id="message"></p>
+    </form>
+  </main>
+
+  <div id="panel" class="admin" hidden>
+    <nav>
+      <button data-page="today">Bugun</button>
+      <button data-page="masters">Ustalar</button>
+      <button data-page="clients">Mijozlar</button>
+      <button id="logout">Chiqish</button>
+    </nav>
+    <section>
+      <table id="table"></table>
+    </section>
+  </div>
+
+  <script src="admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+{
+  "name": "ebarbershop",
+  "version": "1.0.0",
+  "description": "eBarbershop — Multi-page React Barbershop Booking & Admin System with Telegram Bot",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev:server": "node server/index.js",
+    "dev:client": "npm --prefix client run dev",
+    "build": "npm --prefix client run build"
+  }
+}
